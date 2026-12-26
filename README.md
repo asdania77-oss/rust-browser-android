@@ -20,6 +20,13 @@ iklan yang mengganggu.
   Screenshot halaman penuh + PDF, Kunci Aplikasi sidik jari/PIN.
 - Sinkron Bookmark & Tab lokal (file + kode), Penghemat Data,
   Anti-Popup & Anti-Redirect, Toko Ekstensi internal.
+- v0.4.0: filter EasyList/uBlock, anti-fingerprint, tab grup/
+  vertikal/tidur, isi otomatis + brankas sandi Keystore, desktop
+  per situs, video PiP, torrent/magnet, DNS pilihan penyedia
+  (bukan VPN), asisten ringkas lokal, tema/wallpaper/ikon, iklan
+  video film + lewati intro, mode malam paksa, baca bersuara,
+  catatan+stabilo, unduh gambar ZIP, cek phishing, harga
+  termurah, kupon, mode anak, statistik harian.
 - Bisa dijadikan browser default Android dari Pengaturan aplikasi.
 
 ## Cara install
@@ -36,10 +43,13 @@ repo ini. Bila ada versi lebih baru, popup **Download & Install** muncul
 di dalam aplikasi; bila sudah versi terbaru, tidak ada popup. Cek manual
 juga tersedia di Pengaturan → Cek update.
 
-Versi terbaru: **0.3.0** — semua fitur baru: Mode Baca Bersih, Unduh
-Media bisa dilanjutkan (resume), Anti-Popup & Anti-Redirect,
-Penerjemah Halaman, Screenshot Halaman Penuh + PDF, Kunci Aplikasi
-sidik jari/PIN, Sinkron Bookmark & Tab lokal (file + kode),
-Penghemat Data, Mini Player & Putar Latar, dan Toko Ekstensi
-internal. Adblock YouTube diperkuat v0.2.9 tetap dipertahankan
-dengan jalur pemutar aman supaya video tidak hitam.
+Versi terbaru: **0.4.0** — 20 fitur baru (menu Fitur Baru v0.4.0):
+filter EasyList/uBlock, anti-fingerprint + hapus data per situs,
+tab grup/vertikal/tidur, isi otomatis + brankas sandi terenkripsi
+Keystore, mode desktop per situs, video popup PiP, torrent/magnet,
+DNS Aman pilihan penyedia (bukan VPN), asisten ringkas lokal,
+tema/wallpaper/ikon, blokir iklan video film + lewati intro, mode
+malam paksa, baca bersuara, catatan + stabilo, unduh semua gambar
+ZIP, cek keamanan/phishing, harga termurah, kupon otomatis, mode
+anak PIN orang tua, statistik harian. Adblock YouTube v0.2.9 dan
+fitur v0.3.0 tetap dipertahankan, pemutar tidak hitam.
