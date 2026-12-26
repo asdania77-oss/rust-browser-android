@@ -16,6 +16,10 @@ iklan yang mengganggu.
 - Histori bisa dihapus semua, berkas unduhan bisa dihapus beneran dari HP.
 - Banyak widget layar utama: pencarian, suara, gambar, pintasan situs,
   perisai, bookmark, unduhan, riwayat, cek update, dan widget besar.
+- Mode Baca Bersih, Unduh Media (resume), Penerjemah Halaman,
+  Screenshot halaman penuh + PDF, Kunci Aplikasi sidik jari/PIN.
+- Sinkron Bookmark & Tab lokal (file + kode), Penghemat Data,
+  Anti-Popup & Anti-Redirect, Toko Ekstensi internal.
 - Bisa dijadikan browser default Android dari Pengaturan aplikasi.
 
 ## Cara install
@@ -32,9 +36,10 @@ repo ini. Bila ada versi lebih baru, popup **Download & Install** muncul
 di dalam aplikasi; bila sudah versi terbaru, tidak ada popup. Cek manual
 juga tersedia di Pengaturan → Cek update.
 
-Versi terbaru: **0.2.9** — adblock YouTube diperkuat (deteksi iklan
-250ms + MutationObserver, slot iklan daftar dan overlay pemutar
-disembunyikan, iklan dimute + dipercepat maksimum + dilompati ke
-dekat akhir iklan, tombol Lewati diklik otomatis berulang) dengan
-jalur pemutar tetap aman supaya video tidak hitam, mode landscape
-mengikuti rotasi Android, mode mini melayang.
+Versi terbaru: **0.3.0** — semua fitur baru: Mode Baca Bersih, Unduh
+Media bisa dilanjutkan (resume), Anti-Popup & Anti-Redirect,
+Penerjemah Halaman, Screenshot Halaman Penuh + PDF, Kunci Aplikasi
+sidik jari/PIN, Sinkron Bookmark & Tab lokal (file + kode),
+Penghemat Data, Mini Player & Putar Latar, dan Toko Ekstensi
+internal. Adblock YouTube diperkuat v0.2.9 tetap dipertahankan
+dengan jalur pemutar aman supaya video tidak hitam.
