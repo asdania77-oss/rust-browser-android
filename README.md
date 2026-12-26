@@ -32,8 +32,9 @@ repo ini. Bila ada versi lebih baru, popup **Download & Install** muncul
 di dalam aplikasi; bila sudah versi terbaru, tidak ada popup. Cek manual
 juga tersedia di Pengaturan → Cek update.
 
-Versi terbaru: **0.2.8** — adblock YouTube aman (slot iklan daftar
-disembunyikan, tombol Lewati diklik otomatis, iklan dimute +
-dipercepat) dengan jalur pemutar tetap polos seperti Chrome supaya
-video tidak hitam, mode landscape mengikuti rotasi Android, mode
-mini melayang.
+Versi terbaru: **0.2.9** — adblock YouTube diperkuat (deteksi iklan
+250ms + MutationObserver, slot iklan daftar dan overlay pemutar
+disembunyikan, iklan dimute + dipercepat maksimum + dilompati ke
+dekat akhir iklan, tombol Lewati diklik otomatis berulang) dengan
+jalur pemutar tetap aman supaya video tidak hitam, mode landscape
+mengikuti rotasi Android, mode mini melayang.
