@@ -32,5 +32,6 @@ repo ini. Bila ada versi lebih baru, popup **Download & Install** muncul
 di dalam aplikasi; bila sudah versi terbaru, tidak ada popup. Cek manual
 juga tersedia di Pengaturan → Cek update.
 
-Versi terbaru: **0.1.3** — perbaikan force close saat aplikasi dibuka,
-auto-cek update, widget layar utama, dan browser default.
+Versi terbaru: **0.2.4** — perbaikan bug layar hitam besar menutupi
+YouTube saat landscape, mode landscape mengikuti rotasi Android,
+mode mini melayang, dan adblock YouTube diperkuat.
