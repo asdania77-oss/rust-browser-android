@@ -32,7 +32,8 @@ repo ini. Bila ada versi lebih baru, popup **Download & Install** muncul
 di dalam aplikasi; bila sudah versi terbaru, tidak ada popup. Cek manual
 juga tersedia di Pengaturan → Cek update.
 
-Versi terbaru: **0.2.7** — YouTube WebView polos seperti Chrome
-(tanpa script injeksi, tanpa intercept jalur pemutar, cache YouTube
-dibersihkan sekali, Pengaturan → Diagnostik Pemutar), mode landscape
-mengikuti rotasi Android, mode mini melayang.
+Versi terbaru: **0.2.8** — adblock YouTube aman (slot iklan daftar
+disembunyikan, tombol Lewati diklik otomatis, iklan dimute +
+dipercepat) dengan jalur pemutar tetap polos seperti Chrome supaya
+video tidak hitam, mode landscape mengikuti rotasi Android, mode
+mini melayang.
