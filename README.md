@@ -32,6 +32,7 @@ repo ini. Bila ada versi lebih baru, popup **Download & Install** muncul
 di dalam aplikasi; bila sudah versi terbaru, tidak ada popup. Cek manual
 juga tersedia di Pengaturan → Cek update.
 
-Versi terbaru: **0.2.4** — perbaikan bug layar hitam besar menutupi
-YouTube saat landscape, mode landscape mengikuti rotasi Android,
-mode mini melayang, dan adblock YouTube diperkuat.
+Versi terbaru: **0.2.5** — perbaikan berlapis bug layar hitam besar
+menutupi YouTube saat landscape (force-dark YouTube mati,
+pre-raster mati, sapuan overlay hitam kosong), mode landscape
+mengikuti rotasi Android, mode mini melayang, adblock diperkuat.
